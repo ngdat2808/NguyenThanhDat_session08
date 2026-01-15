@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+}
+
+
+.hero {
+    background-color: #0ea5e9;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+.hero h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.nav {
+    background-color: #e0f2fe;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 12px;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+.nav a {
+    text-decoration: none;
+    color: #0369a1;
+    padding: 6px 15px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.nav a:hover {
+    background-color: #0284c7;
+    color: white;
+    margin: 0px 20px;
+}
+
+
+.container {
+    padding: 20px;
+}
+
+
+.card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+.card h2 {
+    margin-bottom: 10px;
+}
+
+
+.commitment {
+    background-color: #ecfeff;
+    padding: 25px;
+    border-radius: 15px;
+    border-left: 6px solid #0284c7;
+}
+
+.commitment h2 {
+    margin-bottom: 30px;
+}
+
+.commitment ul {
+    list-style: none;
+}
+
+.commitment li {
+    margin: 8px 0;
+}
+
+
+footer {
+    background-color: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 40px;
+    margin-top: 40px;
+    border-radius: 20px;
+}
